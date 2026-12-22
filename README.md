@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/hebatnigoro/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/hebatnigoro/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/hebatnigoro/LeetCode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/hebatnigoro/LeetCode/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/hebatnigoro/LeetCode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/hebatnigoro/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/hebatnigoro/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/hebatnigoro/LeetCode/tree/master/0202-happy-number) |
 ## Array
 |  |
 | ------- |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/hebatnigoro/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/hebatnigoro/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/hebatnigoro/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/hebatnigoro/LeetCode/tree/master/0202-happy-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/hebatnigoro/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/hebatnigoro/LeetCode/tree/master/0202-happy-number) |
 ## Database
 |  |
 | ------- |
